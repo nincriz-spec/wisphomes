@@ -7,8 +7,8 @@ export const INITIALS = "WH";
 export const ADDRESS = "Brgy. Marcos, Laoag City, Ilocos Norte";
 
 // Your WISP Digital number, for example "0917 000 0000". Anything left blank is hidden on the site.
-export const MOBILE = "";
-export const EMAIL = "";
+export const MOBILE = "+639665494202";
+export const EMAIL = "admin@thewispdigital.com";
 
 // Full links, for example "https://m.me/yourpage". Blank ones are hidden.
 export const MESSENGER = "";
