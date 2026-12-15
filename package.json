@@ -1,0 +1,22 @@
+{
+  "name": "wisp-homes",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview --host",
+    "db:setup": "node --env-file=.env.local scripts/setup.js",
+    "leads": "node --env-file=.env.local scripts/leads.js"
+  },
+  "dependencies": {
+    "@tidbcloud/serverless": "0.x",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.0.0"
+  }
+}
