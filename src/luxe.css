@@ -1,0 +1,124 @@
+/* Design C: evening navy, ivory and gold */
+.c{--w:1240px;--sans:Figtree,system-ui,sans-serif;--serif:"Cormorant Garamond",Georgia,serif;--ink:#101d2b;--gold:#e0b25a;--ivory:#faf8f4;--soft:#59636f;--line:#dcd7cc;background:var(--ivory);color:var(--ink);font:400 17px/1.65 var(--sans)}
+.c h1,.c h2{font-family:var(--serif);font-weight:500;letter-spacing:-.015em;text-wrap:balance}
+.c h2{font-size:clamp(36px,4.6vw,58px);line-height:1.06}
+.c .btn{min-height:50px;padding:12px 26px;border-radius:30px;font-weight:600;font-size:16px;white-space:nowrap}
+.c .gold{background:var(--gold);color:var(--ink)}
+.c .ink{background:var(--ink);color:#fff}
+.c .glass{border:1px solid #ffffff8c;color:#fff;background:#101d2b59}
+.c .rule{border:1px solid var(--ink)}
+.c .rule:hover{background:var(--ink);color:#fff;filter:none}
+.c .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+
+.c .hero{position:relative;isolation:isolate;display:flex;flex-direction:column;min-height:min(880px,100svh);background:var(--ink);color:#fff;margin-bottom:54px}
+.c .hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(#0b1520b3,#0b152000 26%),linear-gradient(90deg,#0b1520d9,#0b15208c 45%,#0b152000 80%),linear-gradient(0deg,#0b1520a6,#0b152000 40%)}
+.c .bar{padding-block:22px;position:relative}
+.c .logo{font:600 30px/1 var(--serif);letter-spacing:-.01em;white-space:nowrap}
+.c nav{gap:34px;font-size:16px;margin-inline:auto}
+.c .bar .btn{min-height:46px}
+.c .toggle{display:none;min-height:44px;padding:0 18px;border:1px solid #ffffff8c;border-radius:24px;font-weight:600;font-size:15px}
+.c .intro{margin-block:auto;padding-block:56px 60px}
+.c h1{font-size:clamp(46px,7.4vw,96px);line-height:.96;max-width:10.5em}
+.c .intro p{font-size:clamp(17px,1.5vw,20px);line-height:1.6;max-width:33em;margin:24px 0 32px;color:#eef1f3}
+.c .acts{display:flex;flex-wrap:wrap;gap:12px}
+.c .finder{margin-bottom:-44px}
+.c .finder>div{display:grid;grid-template-columns:1.3fr 1fr 1fr auto;align-items:center;padding:12px;border-radius:48px;background:#fff;color:var(--ink);box-shadow:0 24px 60px #101d2b38}
+.c .pick{padding:8px 24px;border-right:1px solid var(--line);font-size:14px;line-height:1.5;color:var(--soft)}
+.c .pick:nth-child(3){border-right:0}
+.c .pick:focus-within{border-radius:30px}
+.c .pick select{font-size:17px;color:var(--ink)}
+.c .finder .btn{min-height:64px;padding-inline:34px;border-radius:36px}
+
+.c .kinds{padding-block:clamp(64px,8vw,116px)}
+.c .kinds h2{max-width:15em}
+.c .kinds>div{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:clamp(28px,4vw,52px)}
+.c .kinds button{position:relative;isolation:isolate;display:flex;align-items:flex-end;aspect-ratio:4/5;overflow:hidden;border-radius:18px;background:var(--ink);color:#fff;text-align:left}
+.c .kinds img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;transition:transform .7s ease}
+.c .kinds button:hover img{transform:scale(1.04)}
+.c .kinds button::after{content:"";position:absolute;inset:40% 0 0;z-index:-1;background:linear-gradient(#0b152000,#0b1520e6)}
+.c .kinds span{padding:28px;font-size:16px;line-height:1.5}
+.c .kinds b{display:block;font:500 34px/1.15 var(--serif);margin-bottom:4px}
+
+.c .homes{padding-bottom:clamp(64px,8vw,116px);scroll-margin-top:32px}
+.c .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:44px 24px;margin-top:clamp(24px,3vw,40px)}
+.c .pic{border-radius:18px;aspect-ratio:4/3;background:#d9dcdd}
+.c .pic img{transition:transform .7s ease}
+.c article:hover .pic img{transform:scale(1.03)}
+.c .tag{top:16px;left:16px;padding:6px 14px;border-radius:20px;background:#fff;color:var(--ink);font-size:14px;font-weight:600;letter-spacing:0;text-transform:none}
+.c .body{display:grid;grid-template-columns:1fr auto;gap:2px 20px;padding-top:18px}
+.c article h3{font:500 28px/1.15 var(--serif)}
+.c .place{color:var(--soft);font-size:16px}
+.c .price{font:600 25px/1.3 var(--serif);white-space:nowrap}
+.c .facts{grid-column:1/-1;margin-top:12px;padding-top:12px;border-top:1px solid var(--line);font-size:15.5px;color:var(--soft)}
+.c .facts b{color:var(--ink);font-weight:600}
+@media(min-width:901px){
+.c .lead-first{grid-template-columns:1.72fr 1fr;grid-template-rows:auto auto}
+.c .lead-first article:first-child{grid-row:span 2;display:flex;flex-direction:column}
+.c .lead-first article:first-child .pic{flex:1;aspect-ratio:auto}
+.c .lead-first article:first-child .pic img{position:absolute;inset:0}
+.c .lead-first article:first-child h3{font-size:40px}
+.c .lead-first article:first-child .price{font-size:34px}
+}
+
+.c .about{display:grid;grid-template-columns:1fr 1fr;background:var(--ink);color:#fff;scroll-margin-top:0}
+.c .about>img{width:100%;height:100%;min-height:640px;object-fit:cover}
+.c .about>div{align-self:center;padding:clamp(48px,7vw,104px) clamp(20px,6vw,96px);max-width:720px}
+.c .about p{margin:20px 0 34px;color:#c6ced6;font-size:18px}
+.c dl>div{padding:18px 0;border-top:1px solid #ffffff2e}
+.c dt{font:500 25px/1.25 var(--serif);color:var(--gold)}
+.c dd{color:#c6ced6;font-size:16px}
+
+.c .towns{padding-block:clamp(64px,8vw,116px);display:grid;grid-template-columns:1fr 1.6fr;gap:40px 72px}
+.c .towns>div{display:flex;flex-wrap:wrap;gap:2px 34px;align-content:flex-start}
+.c .towns button{min-height:48px;font:500 clamp(30px,3.6vw,46px)/1.3 var(--serif);color:var(--ink);text-decoration:underline transparent 1px;text-underline-offset:8px;transition:color .2s,text-decoration-color .2s}
+.c .towns button:hover{color:#8a6420;text-decoration-color:currentColor}
+
+.c .visit{position:relative;isolation:isolate;background:var(--ink);color:#fff;padding-block:clamp(64px,9vw,132px)}
+.c .visit::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#0b1520e0,#0b152099)}
+.c .visit .wrap{display:grid;grid-template-columns:1fr 440px;gap:48px 80px;align-items:center}
+.c .visit div p{margin-top:18px;max-width:30em;font-size:18px;color:#e4e8ec}
+.c .visit .lead{padding:28px;border-radius:22px;background:#fff}
+.c .lead input{height:54px;border-radius:12px;border-color:var(--line);color:var(--ink)}
+.c .lead input::placeholder{color:#66707b;font-size:16px}
+.c .lead .btn{height:54px;background:var(--gold);color:var(--ink)}
+.c .lead p{margin:0;font-size:15px;color:var(--ink)}
+
+.c footer{background:#0b1520;color:#b9c2cb;padding:56px 0 28px}
+.c footer .logo{color:#fff;font-size:30px;margin-bottom:12px}.c footer .logo span{display:none}
+.c footer h3{color:#fff;font-size:16px}.c footer p{font-size:16px}
+.c footer .credit{margin-top:44px;font-size:14px;color:#94a0ab}.c .credit b{color:var(--gold);font-weight:600}
+
+@media(max-width:1000px){
+.c .toggle{display:block;margin-left:auto}
+.c .book{display:none}
+.c nav{display:none;position:absolute;top:80px;left:20px;right:20px;z-index:5;margin:0;padding:10px 24px;border-radius:18px;background:#fff;color:var(--ink);box-shadow:0 24px 60px #0b152066}
+.c nav.open{display:grid;gap:0}
+.c nav a{padding:13px 0;font-size:18px;border-bottom:1px solid var(--line)}.c nav a:last-child{border:0}
+.c .finder>div{grid-template-columns:1fr 1fr;border-radius:26px;padding:14px}
+.c .pick{border-right:0;padding:8px 14px}
+.c .finder .btn{min-height:54px}
+.c .visit .wrap{grid-template-columns:1fr 1fr;gap:36px}
+}
+@media(max-width:900px){
+.c .grid{grid-template-columns:1fr 1fr}
+.c .lead-first article:first-child{grid-column:1/-1}
+.c .about{grid-template-columns:1fr}.c .about>img{min-height:0;aspect-ratio:4/3}
+.c .towns{grid-template-columns:1fr}
+}
+@media(max-width:760px){
+.c .bar{padding-block:16px}.c .logo{font-size:27px}
+.c nav{top:70px;left:16px;right:16px}
+.c .intro{padding-block:72px 40px}
+.c .hero::after{background:linear-gradient(#0b1520b3,#0b152073 22%,#0b1520b8 48%,#0b1520b8 72%,#0b152080)}
+.c .visit::after{background:#0b1520c7}
+.c .intro p{margin:18px 0 26px}
+.c .intro .btn{padding-inline:22px}
+.c .finder .btn{grid-column:auto}
+.c .finder>div>.pick:first-child{grid-column:1/-1}
+.c .finder .btn{grid-column:1/-1;margin-top:6px}
+.c .kinds>div,.c .grid,.c .visit .wrap{grid-template-columns:1fr}
+.c .kinds button{aspect-ratio:5/4}.c .kinds span{padding:20px}
+.c .head{flex-direction:column;align-items:flex-start}
+.c .towns>div{gap:0 26px}
+.c .visit .lead{padding:20px}
+}

@@ -1,6 +1,6 @@
 // "a" = green and gold, "b" = navy and terracotta.
 // Preview the other one any time by adding ?design=a or ?design=b to the address.
-export const DESIGN = "a";
+export const DESIGN = "c";
 
 export const NAME = "Wisp Homes";
 export const INITIALS = "WH";

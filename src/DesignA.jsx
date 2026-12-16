@@ -2,6 +2,7 @@ import { useState } from "react";
 import { LOCATIONS, TYPES } from "./config.js";
 import { useProperties, pick, money, dealText, place, message, goTo } from "./data.js";
 import { Logo, Facts, Select, LeadForm, Footer } from "./shared.jsx";
+import { Photo } from "./photos.jsx";
 
 const BUDGETS = { any: ["Any budget", 0, Infinity], rent: ["Up to ₱50K / month", 0, 50000], low: ["₱1M – ₱3M", 1e6, 3e6], mid: ["₱3M – ₱8M", 3e6, 8e6], high: ["₱8M and up", 8e6, Infinity] };
 const PERKS = [["Verified", "listings"], ["Free", "site viewings"], ["Help with", "financing"], ["Fast", "replies on Messenger"]];
@@ -71,7 +72,7 @@ export default function DesignA() {
           <div className="cards">
             {shown.map((p) => (
               <article key={p.id}>
-                <div className="pic">{p.photo_url && <img src={p.photo_url} alt={p.name} />}<span className="tag">{dealText(p)}</span></div>
+                <div className="pic">{p.photo_url && <Photo src={p.photo_url} alt={p.name} sizes="(max-width:760px) 100vw, 640px" />}<span className="tag">{dealText(p)}</span></div>
                 <div className="body">
                   <p className="price">{money(p)}</p>
                   <h3><button onClick={() => ask(`${p.name}, ${p.location}`)} aria-label={`Ask about ${p.name}`}>{p.name}</button></h3>
@@ -85,7 +86,7 @@ export default function DesignA() {
 
         <section className="why" id="about">
           <div className="wrap">
-            <img src="/images/corner-house.jpg" alt="Modern white house beside a pool" />
+            <Photo src="/images/corner-house.jpg" alt="Modern white house beside a pool" />
             <div>
               <p className="eyebrow">Why choose us</p>
               <h2>A local agent who knows the area.</h2>

@@ -40,7 +40,7 @@ export function useProperties() {
 // filters: null shows the three featured ones; an object shows every match.
 export function pick(list, filters, design) {
   if (!filters) {
-    const first = FEATURED[design].map((n) => list.find((p) => p.name === n)).filter(Boolean);
+    const first = (FEATURED[design] ?? FEATURED.b).map((n) => list.find((p) => p.name === n)).filter(Boolean);
     return [...first, ...list.filter((p) => !first.includes(p))].slice(0, 3);
   }
   const { location, type, deal, beds = 0, min = 0, max = Infinity } = filters;

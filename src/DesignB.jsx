@@ -2,6 +2,7 @@ import { useRef, useState } from "react";
 import { LOCATIONS, TYPES, MESSENGER } from "./config.js";
 import { useProperties, pick, money, dealText, place, message, goTo } from "./data.js";
 import { Logo, Facts, Select, LeadForm, Footer } from "./shared.jsx";
+import { Photo } from "./photos.jsx";
 
 const TABS = { sale: "Buy", rent: "Rent", lots: "Lots" };
 const MAX = {
@@ -74,8 +75,8 @@ export default function DesignB() {
             <dl>{KINDS.map(([t, d]) => <div key={t}><dt>{t}</dt><dd>{d}</dd></div>)}</dl>
           </div>
           <div className="shots">
-            <img className="big" src="/images/hero-pool.jpg" alt="Modern house with a private pool" />
-            <img className="small" src="/images/garden-bungalow.jpg" alt="White bungalow with a garden" />
+            <Photo className="big" src="/images/hero-pool.jpg" alt="Modern house with a private pool" />
+            <Photo className="small" src="/images/garden-bungalow.jpg" alt="White bungalow with a garden" />
             {featured && (
               <div className="float"><span>Featured · {featured.location}</span><b>{money(featured)}</b><i>{featured.beds} beds · Private pool</i></div>
             )}
@@ -107,7 +108,7 @@ export default function DesignB() {
           <div className={`cards n${Math.min(shown.length, 3)}`}>
             {shown.map((p) => (
               <article key={p.id}>
-                <div className="pic">{p.photo_url && <img src={p.photo_url} alt={p.name} />}<span className="tag">{dealText(p)}</span></div>
+                <div className="pic">{p.photo_url && <Photo src={p.photo_url} alt={p.name} sizes="(max-width:760px) 100vw, 640px" />}<span className="tag">{dealText(p)}</span></div>
                 <div className="body">
                   <p className="price">{money(p)}</p>
                   <h3><button onClick={() => ask(`${p.name}, ${p.location}`)} aria-label={`Ask about ${p.name}`}>{p.name}</button></h3>
@@ -145,7 +146,7 @@ export default function DesignB() {
               <p>Tell us what you're looking for and we'll send you available properties on Messenger.</p>
               <div className="acts"><MessageUs className="btn white" /><button className="btn ghost" onClick={() => ask("")}>Schedule a viewing</button></div>
             </div>
-            <img src="/images/garden-bungalow.jpg" alt="White bungalow with a garden" />
+            <Photo src="/images/garden-bungalow.jpg" alt="White bungalow with a garden" />
           </div>
         </section>
       </main>

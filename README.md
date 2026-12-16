@@ -1,6 +1,6 @@
 # Wisp Homes
 
-Real estate homepage in React (Vite) with a TiDB Cloud database. It includes two designs.
+Real estate homepage in React (Vite) with a TiDB Cloud database. It includes three designs.
 
 ## Setup
 
@@ -39,14 +39,10 @@ Run `npm run leads`, or run `SELECT * FROM leads;` in the SQL Editor.
 
 ## Designs and details
 
-- `?design=a` is green and gold, `?design=b` is navy and terracotta. Set the default in `src/config.js`.
+- `?design=c` is evening navy and gold, `?design=a` is green and gold, `?design=b` is navy and terracotta. Set the default in `src/config.js`.
 - Name, address, mobile, email and social links: `src/config.js`
-- Photos: `public/images`
+- Photos: your own go in `public/images`. The page photos are set in `src/photos.jsx`.
 
-## Going live on Cloudflare
+## Going live on Cloudflare Pages
 
-1. Push to GitHub. In Cloudflare, open **Workers & Pages**, choose **Create application**, then **GitHub**, and pick this repo.
-2. Name it `wisp-homes` (it must match `name` in `wrangler.jsonc`). Build command: `npm run build`. Deploy command: `npx wrangler deploy`.
-3. After the first deploy, open **Settings** > **Variables and Secrets** and add `TIDB_HOST`, `TIDB_USER` and `TIDB_PASSWORD`, each with the type **Secret**. Then press **Deploy**.
-
-GitHub Pages will not work, because the site needs a server for the database.
+Build command `npm run build`, output directory `dist`. In **Settings** > **Variables and secrets**, add `TIDB_HOST`, `TIDB_USER` and `TIDB_PASSWORD` (as a Secret), then deploy again.
